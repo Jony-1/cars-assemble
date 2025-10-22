@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="CarsAssembleTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-10-22T17:46:52" hostname="JONATHAN-PC" time="0.058">
+  <properties/>
+  <testcase name="The workingItemsPerMinute should be 26 when line's speed is 8" classname="CarsAssembleTest" time="0.058"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
